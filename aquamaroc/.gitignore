@@ -1,6 +1,12 @@
 .venv/
+venv/
 __pycache__/
-*.pyc
-data/raw/
-
+*.py[cod]
+.pytest_cache/
+.DS_Store
 .env
+.env.*
+!.env.example
+data/raw/
+airflow/logs/
+*.log
